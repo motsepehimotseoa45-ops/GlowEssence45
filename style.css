@@ -1,0 +1,266 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff5f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER - Modified to be inline with nav */
+header {
+    background: linear-gradient(135deg, #ff69b4, #ff1493);
+    color: white;
+    padding: 0.8rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* LOGO - Modified to be inline */
+.logo {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 50%;
+    background-color: #fff3e0;
+    padding: 4px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+    display: block;
+    margin: 0;
+}
+
+.logo:hover {
+    transform: scale(1.02);
+}
+
+/* Header text group (h1 and p) */
+.header-text {
+    line-height: 1.2;
+    margin-left: 1rem;
+}
+
+header h1 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 1px;
+    margin: 0;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+header p {
+    font-size: 0.8rem;
+    color: #fff6e8;
+    font-style: italic;
+    margin: 0;
+}
+
+/* Logo area wrapper */
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-shrink: 0;
+}
+
+/* NAVIGATION - Modified to be inline */
+nav {
+    display: flex;
+    gap: 1.8rem;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    color: white;
+    padding: 0.5rem 0;
+    border-radius: 0;
+    transition: all 0.2s ease;
+    border-bottom: 2px solid transparent;
+    margin: 0;
+    background: transparent;
+}
+
+nav a:hover {
+    background-color: transparent;
+    color: #fff3c9;
+    border-bottom-color: #fff3c9;
+    transform: translateY(-1px);
+}
+
+/* SECTION */
+section {
+    padding: 30px;
+    max-width: 1000px;
+    margin: auto;
+    background: white;
+    border-radius: 24px;
+    margin-top: 2rem;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* HEADINGS */
+h1, h2, h3 {
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #ff1493;
+    border-left: 6px solid #ff69b4;
+    padding-left: 1rem;
+}
+
+/* PARAGRAPHS */
+p {
+    margin-bottom: 15px;
+}
+
+/* VIDEO */
+video {
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* LISTS */
+ul, ol {
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #ffb6c1;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+img {
+    border-radius: 10px;
+}
+
+/* FORM */
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    max-width: 500px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    resize: none;
+}
+
+/* BUTTON */
+button {
+    background: #ff1493;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #c71585;
+}
+
+/* FOOTER */
+footer {
+    background-color: #ff69b4;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.8rem;
+        padding: 1rem;
+    }
+    
+    .logo-area {
+        justify-content: space-between;
+        width: 100%;
+    }
+    
+    nav {
+        justify-content: center;
+        gap: 1.2rem;
+        border-top: 1px solid rgba(255,255,240,0.3);
+        padding-top: 0.8rem;
+    }
+    
+    nav a {
+        display: inline-block;
+        margin: 0;
+    }
+    
+    section {
+        padding: 20px;
+        margin: 1rem;
+    }
+
+    .logo {
+        width: 50px;
+        height: 50px;
+    }
+    
+    header h1 {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        gap: 0.9rem;
+    }
+    
+    nav a {
+        font-size: 0.85rem;
+    }
+}
